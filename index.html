@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neural Core | The Essence of AI</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Orbitron:wght@400;700;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <canvas id="neural-bg"></canvas>
+
+    <div id="intro-screen">
+        <div class="intro-content">
+            <h1 class="glitch-text" data-text="NEURAL CORE">NEURAL CORE</h1>
+            <p class="subtitle fade-in-text">Where intelligence is born.</p>
+            <button id="continue-btn" class="glow-button">CONTINUE</button>
+        </div>
+    </div>
+
+    <main id="main-interface" class="hidden">
+        <nav class="glass-nav">
+            <div class="logo">NC_</div>
+            <ul class="nav-links">
+                <li><a href="#what-is-ai">Concept</a></li>
+                <li><a href="#how-it-works">Mechanics</a></li>
+                <li><a href="#types">Models</a></li>
+                <li><a href="#software">Applications</a></li>
+            </ul>
+        </nav>
+
+        <section id="what-is-ai" class="content-section">
+            <div class="section-header">
+                <h2>01 // WHAT IS AI?</h2>
+                <div class="line"></div>
+            </div>
+            <div class="glass-card dual-layout">
+                <div class="text-side">
+                    <h3>Beyond Code</h3>
+                    <p>Artificial Intelligence is not just programming; it is <span class="highlight">simulation</span>.
+                        Unlike traditional software that follows rigid rules, AI mimics the biological neural networks
+                        of the human brain to learn, adapt, and evolve.</p>
+                </div>
+                <div class="visual-side" id="brain-visual">
+                    <!-- Dynamic comparison visual will go here -->
+                    <div class="comparison-container">
+                        <div class="brain-node human">Human<br>Neuron</div>
+                        <div class="connector"></div>
+                        <div class="brain-node ai">Artificial<br>Perceptron</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- More sections will be injected here -->
+
+        <section id="how-it-works" class="content-section">
+            <div class="section-header">
+                <h2>02 // HOW AI MODELS WORK</h2>
+                <div class="line"></div>
+            </div>
+            <div class="process-flow">
+                <div class="step-card glass-card">
+                    <div class="step-icon">DATA</div>
+                    <h4>Input Layer</h4>
+                    <p>Raw data (pixels, text) enters the system.</p>
+                </div>
+                <div class="flow-arrow font-display">→</div>
+                <div class="step-card glass-card active-process">
+                    <div class="step-icon">LAYER</div>
+                    <h4>Hidden Layers</h4>
+                    <p>Neurons process patterns with weights & biases.</p>
+                </div>
+                <div class="flow-arrow font-display">→</div>
+                <div class="step-card glass-card">
+                    <div class="step-icon">RESULT</div>
+                    <h4>Output Layer</h4>
+                    <p>Final prediction or decision is made.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="neuro-linking" class="content-section">
+            <div class="section-header">
+                <h2>03 // NEURO-LINKING</h2>
+                <div class="line"></div>
+            </div>
+            <div class="glass-card dual-layout">
+                <div class="visual-side" id="synapse-visual">
+                    <!-- CSS Animation of Synapse -->
+                    <div class="synapse-container">
+                        <div class="neuron n1"></div>
+                        <div class="signal"></div>
+                        <div class="neuron n2"></div>
+                    </div>
+                </div>
+                <div class="text-side">
+                    <h3>Digital Synapses</h3>
+                    <p>Just as biological neurons fire signals across synapses, artificial neurons transmit data values.
+                        Strong connections (high weights) amplify the signal, while weak connections suppress it.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="types" class="content-section">
+            <div class="section-header">
+                <h2>04 // TYPES OF AI MODELS</h2>
+                <div class="line"></div>
+            </div>
+            <div class="grid-layout">
+                <div class="glass-card model-card">
+                    <h3>Machine Learning</h3>
+                    <p>Algorithms that improve through experience and data.</p>
+                </div>
+                <div class="glass-card model-card">
+                    <h3>Deep Learning</h3>
+                    <p>Multi-layered neural networks mimicking the brain.</p>
+                </div>
+                <div class="glass-card model-card">
+                    <h3>LLMs</h3>
+                    <p>Large Language Models for text understanding.</p>
+                </div>
+                <div class="glass-card model-card">
+                    <h3>Computer Vision</h3>
+                    <p>AI that can "see" and interpret images.</p>
+                </div>
+                <div class="glass-card model-card">
+                    <h3>Speech Models</h3>
+                    <p>Voice recognition and synthesis systems.</p>
+                </div>
+                <div class="glass-card model-card">
+                    <h3>Generative AI</h3>
+                    <p>Creating new content from learned patterns.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="software" class="content-section">
+            <div class="section-header">
+                <h2>05 // AI SOFTWARE & TOOLS</h2>
+                <div class="line"></div>
+            </div>
+            <div class="software-list">
+                <a href="https://pytorch.org" target="_blank" rel="noopener noreferrer" class="software-item glass-card"
+                    aria-label="PyTorch">
+                    <div class="sw-icon">🔥</div>
+                    <div class="sw-info">
+                        <h4>PyTorch</h4>
+                        <p>Deep learning framework by Meta.</p>
+                    </div>
+                </a>
+                <a href="https://www.tensorflow.org" target="_blank" rel="noopener noreferrer"
+                    class="software-item glass-card" aria-label="TensorFlow">
+                    <div class="sw-icon">🧠</div>
+                    <div class="sw-info">
+                        <h4>TensorFlow</h4>
+                        <p>End-to-end ML platform by Google.</p>
+                    </div>
+                </a>
+                <a href="https://huggingface.co" target="_blank" rel="noopener noreferrer"
+                    class="software-item glass-card" aria-label="Hugging Face">
+                    <div class="sw-icon">🤗</div>
+                    <div class="sw-info">
+                        <h4>Hugging Face</h4>
+                        <p>The AI community helper.</p>
+                    </div>
+                </a>
+                <a href="https://platform.openai.com" target="_blank" rel="noopener noreferrer"
+                    class="software-item glass-card" aria-label="OpenAI API">
+                    <div class="sw-icon">🤖</div>
+                    <div class="sw-info">
+                        <h4>OpenAI API</h4>
+                        <p>Access to GPT models.</p>
+                    </div>
+                </a>
+                <a href="https://stability.ai" target="_blank" rel="noopener noreferrer"
+                    class="software-item glass-card" aria-label="Stable Diffusion">
+                    <div class="sw-icon">🖌️</div>
+                    <div class="sw-info">
+                        <h4>Stable Diffusion</h4>
+                        <p>Open source image generation.</p>
+                    </div>
+                </a>
+                <a href="https://scikit-learn.org" target="_blank" rel="noopener noreferrer"
+                    class="software-item glass-card" aria-label="Scikit-Learn">
+                    <div class="sw-icon">🐍</div>
+                    <div class="sw-info">
+                        <h4>Scikit-Learn</h4>
+                        <p>Simple and efficient tools for data analysis.</p>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+
+    </main>
+
+    <!-- Module Overlay -->
+    <div id="module-overlay" class="hidden">
+        <div class="overlay-nav">
+            <button id="close-module" class="glow-button small">← Back to Core</button>
+            <div class="module-logo">NC_MODULE</div>
+        </div>
+
+        <div class="module-content">
+            <!-- Header Section -->
+            <header class="module-header">
+                <h1 id="m-title" class="glitch-text">MODULE TITLE</h1>
+                <p id="m-subtitle" class="fade-in-text">Module subtitle goes here.</p>
+            </header>
+
+            <!-- 1. What is it? -->
+            <section class="mod-section glass-card">
+                <h2>01 // CONCEPT</h2>
+                <p id="m-desc">Description text.</p>
+                <div class="analogy-box" id="m-analogy">
+                    <!-- Dynamic analogy content -->
+                </div>
+            </section>
+
+            <!-- 2. How it Works -->
+            <section class="mod-section">
+                <h2>02 // MECHANISM</h2>
+                <div class="flow-diagram" id="m-flow">
+                    <!-- Dynamic flow steps -->
+                </div>
+            </section>
+
+            <!-- 3. Components -->
+            <section class="mod-section">
+                <h2>03 // CORE COMPONENTS</h2>
+                <div class="components-grid" id="m-components">
+                    <!-- Dynamic component cards -->
+                </div>
+            </section>
+
+            <!-- 4. Training -->
+            <section class="mod-section glass-card">
+                <h2>04 // TRAINING PIPELINE</h2>
+                <div class="pipeline-visual" id="m-pipeline">
+                    <!-- Dynamic pipeline -->
+                </div>
+            </section>
+
+            <!-- 5. Applications -->
+            <section class="mod-section">
+                <h2>05 // REAL-WORLD APPLICATIONS</h2>
+                <div class="app-grid" id="m-apps">
+                    <!-- Dynamic apps -->
+                </div>
+            </section>
+
+            <!-- 6. Tools -->
+            <section class="mod-section">
+                <h2>06 // TOOLS & SOFTWARE</h2>
+                <div class="tools-list" id="m-tools">
+                    <!-- Dynamic tools -->
+                </div>
+            </section>
+
+            <!-- 7. Interactive Visual -->
+            <section class="mod-section centered-section">
+                <h2>07 // INTERACTIVE DEMO</h2>
+                <div class="interactive-area" id="m-demo">
+                    <!-- Area for canvas/animation -->
+                    <div class="placeholder-anim">Interactive Data Flow</div>
+                </div>
+            </section>
+
+            <!-- 8. Learn More -->
+            <section class="mod-section">
+                <h2>08 // LEARN MORE</h2>
+                <div class="resources-list" id="m-learn-more">
+                    <!-- Dynamic links -->
+                </div>
+            </section>
+
+            <!-- 9. Related Topics -->
+            <section class="mod-section">
+                <h2>09 // RELATED TOPICS</h2>
+                <div class="related-grid" id="m-related">
+                    <!-- Dynamic logic links -->
+                </div>
+            </section>
+
+            <!-- 10. Summary -->
+            <section class="mod-section glass-card summary-card">
+                <h2>10 // SUMMARY</h2>
+                <p id="m-summary">Summary text.</p>
+            </section>
+
+            <footer class="module-footer">
+                <div class="end-line"></div>
+                <p>NEURAL CORE SYSTEM // END OF MODULE</p>
+            </footer>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
